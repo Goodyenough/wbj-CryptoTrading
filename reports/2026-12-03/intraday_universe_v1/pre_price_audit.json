@@ -1,0 +1,41 @@
+{
+  "source_sha256": {
+    "__init__.py": "91a0ba5f75f77e113d153e9afe291cbb8b77fcbccba6571ffa2216fcdca0048c",
+    "data.py": "23d3049d3fad35dfc67afefaceeb808c83e7f450e50dce475d8eb9361e5a3a23",
+    "ingest.py": "16f24eff78a54f64cad5586474b9d8ea6c08b6c8074b01d654e355b2633e398c",
+    "protocol.json": "96aee159dedc6a465cd81ac44971c1026c6c85dd6d726c6b6e9095eaa99fa6e2",
+    "PROTOCOL.md": "27dcc5dca61a0960b27689ae0338a23a22e87c2cf8eb181f1f1466230b926376"
+  },
+  "candidates": [
+    "ETHUSDT",
+    "BTCUSDT",
+    "SOLUSDT",
+    "DOGEUSDT",
+    "XRPUSDT",
+    "BNBUSDT",
+    "AVAXUSDT",
+    "ENAUSDT",
+    "SUIUSDT",
+    "1000PEPEUSDT",
+    "WLDUSDT",
+    "LINKUSDT",
+    "ADAUSDT",
+    "LTCUSDT",
+    "WIFUSDT",
+    "AAVEUSDT",
+    "BCHUSDT",
+    "ARBUSDT",
+    "DOTUSDT",
+    "1000BONKUSDT",
+    "NEARUSDT",
+    "UNIUSDT",
+    "FILUSDT",
+    "ONDOUSDT",
+    "TRXUSDT",
+    "1000SHIBUSDT",
+    "TIAUSDT",
+    "CRVUSDT",
+    "XLMUSDT",
+    "OPUSDT"
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "rows": [
+    {
+      "symbol": "BTCUSDT",
+      "status": "eligible",
+      "median_daily_quote": 12420557734.099049,
+      "total_quote": 363884873851.9729,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "status": "eligible",
+      "median_daily_quote": 15368171667.92618,
+      "total_quote": 495561415819.8158,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "eligible",
+      "median_daily_quote": 693948889.5597,
+      "total_quote": 26650896909.10761,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "status": "eligible",
+      "median_daily_quote": 5884674030.084535,
+      "total_quote": 164638813930.3727,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "status": "eligible",
+      "median_daily_quote": 1462603679.328745,
+      "total_quote": 44636917064.5313,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "status": "eligible",
+      "median_daily_quote": 1747319084.0944252,
+      "total_quote": 59241331022.744415,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "status": "eligible",
+      "median_daily_quote": 468630064.6769,
+      "total_quote": 14335019574.380299,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "status": "eligible",
+      "median_daily_quote": 111272437.85183999,
+      "total_quote": 3651738264.98334,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "status": "eligible",
+      "median_daily_quote": 662947707.795,
+      "total_quote": 21412534845.645996,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "status": "eligible",
+      "median_daily_quote": 500463797.76632,
+      "total_quote": 14605073152.08083,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "status": "eligible",
+      "median_daily_quote": 584077479.408295,
+      "total_quote": 18166960465.98104,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "status": "eligible",
+      "median_daily_quote": 240663955.981235,
+      "total_quote": 6822226621.28396,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "status": "eligible",
+      "median_daily_quote": 149807416.21412998,
+      "total_quote": 5388999886.916182,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "status": "eligible",
+      "median_daily_quote": 161760242.32755,
+      "total_quote": 5282368023.3708,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "status": "eligible",
+      "median_daily_quote": 126820558.5985,
+      "total_quote": 4802205706.185,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "APTUSDT",
+      "status": "eligible",
+      "median_daily_quote": 82368546.61534,
+      "total_quote": 2585974116.77772,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "status": "eligible",
+      "median_daily_quote": 176444132.79504502,
+      "total_quote": 5371199621.27855,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "OPUSDT",
+      "status": "eligible",
+      "median_daily_quote": 95961474.50151,
+      "total_quote": 3090926932.114131,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "INJUSDT",
+      "status": "eligible",
+      "median_daily_quote": 67013665.958900005,
+      "total_quote": 2013769878.3617,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "SEIUSDT",
+      "status": "eligible",
+      "median_daily_quote": 87344858.9226,
+      "total_quote": 2665643501.7550006,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "status": "eligible",
+      "median_daily_quote": 99104401.01269999,
+      "total_quote": 3204474778.1,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "FILUSDT",
+      "status": "eligible",
+      "median_daily_quote": 118528754.563,
+      "total_quote": 4027321361.4839,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "status": "eligible",
+      "median_daily_quote": 202753089.57614,
+      "total_quote": 6231101864.4785795,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "status": "eligible",
+      "median_daily_quote": 506281403.7704663,
+      "total_quote": 18120959744.059357,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "1000SHIBUSDT",
+      "status": "eligible",
+      "median_daily_quote": 98779327.3073375,
+      "total_quote": 3357172804.6440387,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "status": "eligible",
+      "median_daily_quote": 163141630.185316,
+      "total_quote": 5034415668.709478,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "TONUSDT",
+      "status": "eligible",
+      "median_daily_quote": 54799404.545985,
+      "total_quote": 1791442761.6096702,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "status": "eligible",
+      "median_daily_quote": 146658872.55150002,
+      "total_quote": 4448712190.514999,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ATOMUSDT",
+      "status": "eligible",
+      "median_daily_quote": 41027031.159135,
+      "total_quote": 1335241110.4333196,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "status": "eligible",
+      "median_daily_quote": 90024319.64702,
+      "total_quote": 2842206990.16469,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "status": "eligible",
+      "median_daily_quote": 193047103.5065,
+      "total_quote": 5862173946.999999,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "FETUSDT",
+      "status": "eligible",
+      "median_daily_quote": 46971072.7069,
+      "total_quote": 1519458581.8731997,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "status": "eligible",
+      "median_daily_quote": 31107367.99725,
+      "total_quote": 990234410.3863,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "status": "eligible",
+      "median_daily_quote": 96691387.07357,
+      "total_quote": 2953815477.4888496,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "XLMUSDT",
+      "status": "eligible",
+      "median_daily_quote": 106322663.646815,
+      "total_quote": 3132450012.3429403,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ICPUSDT",
+      "status": "eligible",
+      "median_daily_quote": 29745696.904,
+      "total_quote": 951346120.734,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "status": "eligible",
+      "median_daily_quote": 32633063.88159,
+      "total_quote": 988134374.79446,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "VETUSDT",
+      "status": "eligible",
+      "median_daily_quote": 19440322.265221998,
+      "total_quote": 620310975.8204441,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "SANDUSDT",
+      "status": "eligible",
+      "median_daily_quote": 21668310.770825,
+      "total_quote": 768257155.00567,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "MANAUSDT",
+      "status": "eligible",
+      "median_daily_quote": 18255623.22025,
+      "total_quote": 665816033.4505001,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "status": "eligible",
+      "median_daily_quote": 45415656.72597501,
+      "total_quote": 1476170917.6299303,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "status": "eligible",
+      "median_daily_quote": 324867435.34275,
+      "total_quote": 17337231648.3134,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "status": "eligible",
+      "median_daily_quote": 10225301.98978,
+      "total_quote": 655638934.32032,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "status": "eligible",
+      "median_daily_quote": 593345236.95525,
+      "total_quote": 19752749558.9045,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "JUPUSDT",
+      "status": "eligible",
+      "median_daily_quote": 38951833.89095,
+      "total_quote": 1249305329.0358002,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "status": "eligible",
+      "median_daily_quote": 115844551.276795,
+      "total_quote": 3971038049.2473106,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "status": "eligible",
+      "median_daily_quote": 77340600.30113,
+      "total_quote": 2441028046.2386904,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "PENDLEUSDT",
+      "status": "eligible",
+      "median_daily_quote": 51996137.9019,
+      "total_quote": 1476356954.5177,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "RUNEUSDT",
+      "status": "eligible",
+      "median_daily_quote": 14297316.026999999,
+      "total_quote": 423255529.82600003,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    },
+    {
+      "symbol": "CRVUSDT",
+      "status": "eligible",
+      "median_daily_quote": 101527745.85225001,
+      "total_quote": 3190260678.314,
+      "historical_contract_metadata": "unknown",
+      "historical_spread_depth": "unknown"
+    }
+  ],
+  "candidates": [
+    "ETHUSDT",
+    "BTCUSDT",
+    "SOLUSDT",
+    "DOGEUSDT",
+    "XRPUSDT",
+    "BNBUSDT",
+    "AVAXUSDT",
+    "ENAUSDT",
+    "SUIUSDT",
+    "1000PEPEUSDT",
+    "WLDUSDT",
+    "LINKUSDT",
+    "ADAUSDT",
+    "LTCUSDT",
+    "WIFUSDT",
+    "AAVEUSDT",
+    "BCHUSDT",
+    "ARBUSDT",
+    "DOTUSDT",
+    "1000BONKUSDT",
+    "NEARUSDT",
+    "UNIUSDT",
+    "FILUSDT",
+    "ONDOUSDT",
+    "TRXUSDT",
+    "1000SHIBUSDT",
+    "TIAUSDT",
+    "CRVUSDT",
+    "XLMUSDT",
+    "OPUSDT"
+  ],
+  "sufficient": true,
+  "selection_source": "2025-09_only_within_predeclared_seed",
+  "execution_qualified": false
+}

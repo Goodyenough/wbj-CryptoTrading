@@ -1,0 +1,307 @@
+{
+  "rows": [
+    {
+      "symbol": "ETHUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 552,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 552,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 552,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "FILUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 6,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 1,
+      "funding_events": 552,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "1000SHIBUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 552,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "CRVUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 1,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "XLMUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    },
+    {
+      "symbol": "OPUSDT",
+      "status": "price_research_pass",
+      "rows": 132480,
+      "zero_volume_minutes": 0,
+      "funding_events": 276,
+      "execution_qualified": false,
+      "spread_depth": "unknown",
+      "funding_mark_proxy": "trade_minute_open"
+    }
+  ],
+  "complete_pool": true,
+  "research_eligible": 30,
+  "execution_qualified": false
+}

@@ -1,0 +1,62 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "ZECUSDT",
+    "SOLUSDT"
+  ],
+  "start": "2025-10-03",
+  "end": "2026-01-01",
+  "reversal_thresholds": [
+    0.003,
+    0.005,
+    0.01
+  ],
+  "primary_threshold": 0.005,
+  "amplitude_thresholds_pct": [
+    0.5,
+    1,
+    2,
+    3,
+    5
+  ],
+  "duration_boundaries_minutes": [
+    15,
+    30,
+    60,
+    120,
+    240,
+    480,
+    720,
+    1440
+  ],
+  "release_horizons_minutes": [
+    5,
+    15,
+    30,
+    60,
+    120,
+    240
+  ],
+  "release_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "efficiency_horizons_minutes": [
+    15,
+    60,
+    240
+  ],
+  "aggregate_minutes": [
+    3,
+    5,
+    15,
+    30,
+    60,
+    240
+  ],
+  "extreme_days_removed": 3,
+  "scope": "M1-M4; R01 R02 R03 R05 R06 only; stop after M4"
+}
