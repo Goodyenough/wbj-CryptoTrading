@@ -2719,3 +2719,10 @@ dynamic universe 回测（1 年窗口，418 symbols，全缓存）约 644 秒。
 - 保存用户原稿及追加口径，撤回旧信号/评分/组合协议；固定四币1m close DC、0.5%主参数和0.3%/1.0%敏感性，只执行M1–M4。
 - 定义极值/确认、首尾删失、幅度分组、结束后100%释放、8小时占比、固定窗效率及人工抽样；尚无行情统计判断。
 - Git：随 `research: adopt user V2 market motion scope` 提交推送；校验JSON和diff。
+
+## 2026-12-04 00:06 +08:00 - 实现V2四币市场运动统计
+
+- 变更：简单独立core/run脚本，统一DC事件驱动R01/R02/R03/R05/R06；极值与确认、删失、敏感性、日周统计、释放截断、固定窗效率和确定性抽样图。只复用旧data.py归档校验，不调用旧信号/排名。
+- 验证：30 passed；手算、前缀不变、结束后不读下一波段、边界归组、四币限制与聚合缺柱检查通过；compileall通过。首次统计前冻结实现。
+- 环境：numpy2.5.4保持；新增matplotlib3.11.2用于标准研究图，requirements.txt记录版本；原生产配置不改。
+- Git：随 `research: implement V2 descriptive market motion analysis` 提交推送；下一步M1数据检查后离线统计，无策略回测。

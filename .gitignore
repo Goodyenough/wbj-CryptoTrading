@@ -11,3 +11,4 @@ data/*.db-wal
 reports/**/.n2_cache/
 data/research_snapshots/
 data/intraday_universe_cache/
+data/market_motion_v2_aggregates/
