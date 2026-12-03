@@ -1,0 +1,330 @@
+{
+  "batches": [
+    {
+      "symbol": "BTCUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 318,
+      "arithmetic_and_path_assertions": 16293,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 318,
+      "arithmetic_and_path_assertions": 16287,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 318,
+      "arithmetic_and_path_assertions": 16300,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 318,
+      "arithmetic_and_path_assertions": 16297,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 339,
+      "arithmetic_and_path_assertions": 17456,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 339,
+      "arithmetic_and_path_assertions": 17447,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 339,
+      "arithmetic_and_path_assertions": 17480,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 339,
+      "arithmetic_and_path_assertions": 17474,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 346,
+      "arithmetic_and_path_assertions": 17733,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 346,
+      "arithmetic_and_path_assertions": 17733,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 346,
+      "arithmetic_and_path_assertions": 17728,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 346,
+      "arithmetic_and_path_assertions": 17728,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 325,
+      "arithmetic_and_path_assertions": 16727,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 325,
+      "arithmetic_and_path_assertions": 16724,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 325,
+      "arithmetic_and_path_assertions": 16719,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 325,
+      "arithmetic_and_path_assertions": 16713,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 360,
+      "arithmetic_and_path_assertions": 18516,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 360,
+      "arithmetic_and_path_assertions": 18516,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 360,
+      "arithmetic_and_path_assertions": 18514,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 360,
+      "arithmetic_and_path_assertions": 18514,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 369,
+      "arithmetic_and_path_assertions": 18994,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 369,
+      "arithmetic_and_path_assertions": 18988,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 369,
+      "arithmetic_and_path_assertions": 18994,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 369,
+      "arithmetic_and_path_assertions": 18988,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 331,
+      "arithmetic_and_path_assertions": 16996,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2024,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 331,
+      "arithmetic_and_path_assertions": 16993,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 331,
+      "arithmetic_and_path_assertions": 17006,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2024,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 331,
+      "arithmetic_and_path_assertions": 17000,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "primary",
+      "events_audited": 396,
+      "arithmetic_and_path_assertions": 20370,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2025,
+      "cost_regime": "normal",
+      "funding_order": "alternative",
+      "events_audited": 396,
+      "arithmetic_and_path_assertions": 20349,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "primary",
+      "events_audited": 396,
+      "arithmetic_and_path_assertions": 20377,
+      "violations": 0,
+      "account_execution_proven": false
+    },
+    {
+      "symbol": "ZECUSDT",
+      "year": 2025,
+      "cost_regime": "stress",
+      "funding_order": "alternative",
+      "events_audited": 396,
+      "arithmetic_and_path_assertions": 20359,
+      "violations": 0,
+      "account_execution_proven": false
+    }
+  ],
+  "violations": 0,
+  "events_audited": 11136,
+  "arithmetic_and_path_assertions": 572313,
+  "max_source_close_ms": 1767225599999,
+  "max_funding_ms": 1767196800001,
+  "account_execution_proven": false
+}

@@ -892,3 +892,8 @@ retest：模拟盘收益受到观察缺口污染，保留原记录并标记受�
 - Reconciliation report: `paper_shadow_reconciliation_2026-07-31_demo_v3.md`, verdict `reconciliation_waiting_for_terminal_outcomes`, complete opportunities 5/10, mature terminal opportunities 0/5, independent symbols 5/3, controls_paper rows 0, incomplete opportunities 0.
 - Decision: `operations_wait_for_plan_linked_rows`; candidate-level logging is structurally working, but attribution is still blocked until plan-linked and mature terminal samples exist.
 - Next action: wait for `ONDOUSDT` or later WATCHING plans to touch entry_high during a 4h paper update; do not deploy or tune `atr_reclaim_0_35`.
+
+
+## 2026-12-03 23:33 +08:00 - 补归档既有实验及封存
+
+本日没有运行实验。补录2026-11-25既有固定48H突破旧年份复核：BTC/ETH/SOL，2024–2025，normal/primary 2057事件、平均净R -0.1022、PF 0.688、盈利率42.39%；随机方向配对ΔR -0.0050且区间跨零，stress平均净R -0.2022；ZEC探索727事件、平均净R -0.0320。结论 `revert / REJECT_FIXED_EVENT_SPEC`：没有建立正净优势，不评价真实账户胜率。原报告在研究分支 `reports/2026-11-25/short_trend_48h_recheck/attempt_01/`。旧方向封存，下一步等新方向定义。

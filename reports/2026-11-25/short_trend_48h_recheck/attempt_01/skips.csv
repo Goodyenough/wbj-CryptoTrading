@@ -1,0 +1,13 @@
+﻿symbol,year,cost_regime,funding_order,decision_ms,side,reason
+ETHUSDT,2025,normal,primary,1764770400000,long,gap_invalid
+ETHUSDT,2025,normal,alternative,1764770400000,long,gap_invalid
+ETHUSDT,2025,stress,primary,1764770400000,long,gap_invalid
+ETHUSDT,2025,stress,alternative,1764770400000,long,gap_invalid
+ZECUSDT,2024,normal,primary,1735675200000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,normal,primary,1735686000000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,normal,alternative,1735675200000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,normal,alternative,1735686000000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,stress,primary,1735675200000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,stress,primary,1735686000000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,stress,alternative,1735675200000,short,incomplete_horizon_before_segment_end
+ZECUSDT,2024,stress,alternative,1735686000000,short,incomplete_horizon_before_segment_end

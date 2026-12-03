@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-11-24T16:10:13.083955+00:00",
+  "protocol_commit": "9ecc35d67096bc469834eddf149eb90cc51036a6",
+  "implementation_commit": "32b082ea181cfec2171697030a1c85ed0a266f87",
+  "protocol_sha256": "240e2a60cdbfc3eda09615063114cb04a2277ff9d034a5286e021cfced5e8462",
+  "source_sha256_LF": {
+    "research/short_trend/__init__.py": "f07a7ed045b2f52c480e38c7dc22b4d72517289290eaaa439c5f5571733d18e9",
+    "research/short_trend/audit.py": "141a65738add67230e94a3a3f3df36406f7d1612d4468fb1dbadfd18f5f1e7f1",
+    "research/short_trend/data.py": "1de4c919977dbee472308f498046125cc58341f1bcde992d367e1985bdb1c68c",
+    "research/short_trend/engine.py": "5917ed8b66e7db01993e8814ab6440d6765c329cd272bb3f4f54e68bcbb11250",
+    "research/short_trend/IMPLEMENTATION_NOTES.md": "9d154cb05f5b757f51f89927ae3f157e705648f42d553a2ff9491cb459a41cde",
+    "research/short_trend/preflight.py": "d116c54dc8fda649d8cc4df712f83c24c72d26977f5348fc6c7b4f3a6605d043",
+    "research/short_trend/protocol.json": "2580b5a13eda859249d09e8f825f64ff26326bee832d503f6423ed3dbb274a35",
+    "research/short_trend/PROTOCOL.md": "381d4a8b584fa8e710f8fcaf67eacbd19a2cdc4b66144df6bbb64becbaaa6767",
+    "research/short_trend/README.md": "e77d78d0ebabb0f6ee0e72de13ed2b6d4d6b898392643a230ef390026b2161d1",
+    "research/short_trend/run.py": "aec0eefcd966e26f925b3f3a27f029ae925edffc6b4f5b3084c1753b7d068291",
+    "research/short_trend/stats.py": "8f7f25d4a97f92d275f6355acda2b9d279e028ddde1c507b9b142b4e04898650"
+  },
+  "primary_symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "exploratory_symbols": [
+    "ZECUSDT"
+  ],
+  "data_role": "known_years_recheck_not_independent_validation",
+  "effective_exclusive_end_ms": 1767225600000,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy_version": "2.5.4",
+  "cache_only_during_strategy_run": true,
+  "historical_account_evaluated": false,
+  "parameter_search": false,
+  "attempt": 1,
+  "completed_utc": "2026-11-24T16:11:04.419107+00:00",
+  "events_total_all_scenarios": 11136
+}
