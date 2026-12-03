@@ -2727,3 +2727,9 @@ dynamic universe 回测（1 年窗口，418 symbols，全缓存）约 644 秒。
 - 原因：用户明确要求新方向前完成旧成果归档，避免分支、笔记和数据分散导致断档。
 - 验证：SQLite在线备份完整性检查ok；766项数据/日志/笔记文件哈希清单；主目录遗留脚本PowerShell parser通过，相关pytest 2 passed，daily/paper cycle帮助均识别--no-obsidian。本次保留并提交已有两处--no-obsidian行为，不新增交易逻辑或参数；未运行回测/发送通知。
 - Git：本条与封存文件随本分支 `chore: archive prior research before new direction` 提交；实际提交号及远端结果见随后交付记录。数据库与本地状态不入Git。
+
+
+## 2026-12-03 23:34 +08:00 - 封存交付确认
+
+- Git：封存提交 `f3bbb961fc4ab98212412ab826b8359f9b34b446` 已成功推送对应origin分支；本条为提交号回填，以 `docs: record research archive delivery` 提交并推送。
+- 验证：备份766个文件逐一重算SHA256全部一致；研究目录为sparse-checkout，使用git add --sparse保留原文历史后归档。主分支原讨论记录的14处历史行尾空格保留，忽略行尾空格后的diff检查通过；研究分支diff检查通过。无新回测，未改生产策略配置。
