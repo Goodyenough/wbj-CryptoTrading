@@ -2703,3 +2703,7 @@ dynamic universe 回测（1 年窗口，418 symbols，全缓存）约 644 秒。
 
 - 计划已随a480aef提交并推送；日期与阶段检查通过。首次diff检查发现TODO及日志EOF多余空行，本次清理；无内容/规则变更。
 - 验证：git diff --cached --check通过；本条随 `docs: tidy development plan delivery log` 提交并推送，reports/仍纳入暂存检查。
+
+## 2026-12-03 23:46 +08:00 - 日内研究P0冻结
+
+冻结P0协议：50币人工种子中以2025-09成交额选30币；固定5m前12根首次突破、ATR14、毛3R/60min；2025-10-03起60/30开发复核。标明种子非全市场、盘口unknown与资金费代理，支持/否定/不足分列。未取数或回测。验证JSON、90天划分与diff；随 research: freeze intraday universe protocol 提交推送。
