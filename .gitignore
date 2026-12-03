@@ -10,3 +10,4 @@ data/*.db-shm
 data/*.db-wal
 reports/**/.n2_cache/
 data/research_snapshots/
+data/intraday_universe_cache/
