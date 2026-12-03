@@ -451,3 +451,10 @@
 - [ ] 下一次正常 daily/cycle 后，继续检查 `paper shadow-decisions`、`paper shadow-maturity` 和 `paper shadow-reconciliation`；若仍为 `no_shadow_samples_yet`，继续等待正常样本，不手动制造样本。
 - [ ] 等待 `ONDOUSDT` WATCHING plan 或后续新计划触发 entry-zone 4h decision，产生 plan-linked shadow rows；candidate-only rows 不得用于 direct filtering / capacity-path attribution。
 - [ ] 当 reconciliation 达到 pre-attribution sample gate 后，只允许启动只读 direct filtering / capacity-path attribution，不得直接升级为 paper deployment。
+
+
+## 2026-12-03 23:33 +08:00 - 旧方向封存
+
+- [x] 收尾遗留脚本、讨论和已生成报告；数据库/研究输入独立备份并通过完整性检查；统一入口 `reports/2026-12-03/RESEARCH_ARCHIVE.md`。
+- [x] 补记11月25日既有回测负结果；该固定规格封存，不接入正式系统。
+- [ ] 新方向待用户定义目标与首个可证伪问题；旧待办全部保留为历史，不自动续跑或承接为新优先级。

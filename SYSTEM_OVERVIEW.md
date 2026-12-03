@@ -189,3 +189,8 @@ flowchart TD
 2. 用 `entry_reclaim_close_enabled=true` 避免首次触碰入场区间就接入。
 3. 用 `tp1_ema_trailing_stop_enabled=true` 替代简单 TP1 后保本。
 4. 暂缓新研究/部署：固定42、relative strength、TP1 50%、ranking/replacement。0.35保留为冻结研究参照；先完成执行与独立对照验收，再解释优势。容量replacement已收口：R42 mean `0.309`、median `-0.223`、positive ratio `42.9%`、trimmed mean约0，且事件集中在少数旧仓簇；不提高 `max_active_positions`。
+
+
+## 2026-12-03 23:33 +08:00 - 封存状态
+
+旧研究历史封存，尚无经新数据证明的稳定净优势；不升级任何候选。独立研究分支不并入生产。11月25日固定48H突破的既有回测为 `REJECT_FIXED_EVENT_SPEC`，账户层未评估。新方向尚未定义；入口 `reports/2026-12-03/RESEARCH_ARCHIVE.md`。

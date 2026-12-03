@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="70" y="22" font-family="Arial" font-size="16" font-weight="700">BNBUSDT 4h evidence chart</text>
+<rect x="70" y="35" width="680" height="330" fill="#fafafa" stroke="#dddddd"/>
+<line x1="70" y1="35.00" x2="750" y2="35.00" stroke="#eeeeee"/>
+<text x="8" y="39.00" font-family="Arial" font-size="11" fill="#555">829.17</text>
+<line x1="70" y1="117.50" x2="750" y2="117.50" stroke="#eeeeee"/>
+<text x="8" y="121.50" font-family="Arial" font-size="11" fill="#555">788.49</text>
+<line x1="70" y1="200.00" x2="750" y2="200.00" stroke="#eeeeee"/>
+<text x="8" y="204.00" font-family="Arial" font-size="11" fill="#555">747.81</text>
+<line x1="70" y1="282.50" x2="750" y2="282.50" stroke="#eeeeee"/>
+<text x="8" y="286.50" font-family="Arial" font-size="11" fill="#555">707.13</text>
+<line x1="70" y1="365.00" x2="750" y2="365.00" stroke="#eeeeee"/>
+<text x="8" y="369.00" font-family="Arial" font-size="11" fill="#555">666.45</text>
+<line x1="79.44" y1="200.69" x2="79.44" y2="222.70" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="74.16" y="206.35" width="10.58" height="2.51" fill="#16a34a" opacity="0.82"/>
+<line x1="98.33" y1="202.80" x2="98.33" y2="216.98" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="93.04" y="206.33" width="10.58" height="3.33" fill="#dc2626" opacity="0.82"/>
+<line x1="117.22" y1="208.62" x2="117.22" y2="216.88" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="111.93" y="209.66" width="10.58" height="1.50" fill="#dc2626" opacity="0.82"/>
+<line x1="136.11" y1="202.66" x2="136.11" y2="220.71" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="130.82" y="210.02" width="10.58" height="7.42" fill="#dc2626" opacity="0.82"/>
+<line x1="155.00" y1="217.10" x2="155.00" y2="226.43" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="149.71" y="217.44" width="10.58" height="5.66" fill="#dc2626" opacity="0.82"/>
+<line x1="173.89" y1="212.82" x2="173.89" y2="227.83" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="168.60" y="215.11" width="10.58" height="7.97" fill="#16a34a" opacity="0.82"/>
+<line x1="192.78" y1="186.86" x2="192.78" y2="217.06" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="187.49" y="195.36" width="10.58" height="19.75" fill="#16a34a" opacity="0.82"/>
+<line x1="211.67" y1="189.68" x2="211.67" y2="199.74" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="206.38" y="195.36" width="10.58" height="2.01" fill="#dc2626" opacity="0.82"/>
+<line x1="230.56" y1="195.50" x2="230.56" y2="208.93" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="225.27" y="197.39" width="10.58" height="8.44" fill="#dc2626" opacity="0.82"/>
+<line x1="249.44" y1="197.87" x2="249.44" y2="211.79" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="244.16" y="201.10" width="10.58" height="4.73" fill="#16a34a" opacity="0.82"/>
+<line x1="268.33" y1="200.04" x2="268.33" y2="207.12" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="263.04" y="201.10" width="10.58" height="2.70" fill="#dc2626" opacity="0.82"/>
+<line x1="287.22" y1="170.82" x2="287.22" y2="203.77" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="281.93" y="173.54" width="10.58" height="30.24" fill="#16a34a" opacity="0.82"/>
+<line x1="306.11" y1="172.40" x2="306.11" y2="201.65" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="300.82" y="173.54" width="10.58" height="22.51" fill="#dc2626" opacity="0.82"/>
+<line x1="325.00" y1="185.04" x2="325.00" y2="202.31" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="319.71" y="185.06" width="10.58" height="10.97" fill="#16a34a" opacity="0.82"/>
+<line x1="343.89" y1="175.28" x2="343.89" y2="191.75" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="338.60" y="175.59" width="10.58" height="9.47" fill="#16a34a" opacity="0.82"/>
+<line x1="362.78" y1="173.25" x2="362.78" y2="207.02" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="357.49" y="175.59" width="10.58" height="26.18" fill="#dc2626" opacity="0.82"/>
+<line x1="381.67" y1="176.54" x2="381.67" y2="204.79" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="376.38" y="198.66" width="10.58" height="3.10" fill="#16a34a" opacity="0.82"/>
+<line x1="400.56" y1="187.55" x2="400.56" y2="219.29" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="395.27" y="198.66" width="10.58" height="17.50" fill="#dc2626" opacity="0.82"/>
+<line x1="419.44" y1="189.48" x2="419.44" y2="217.79" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="414.16" y="195.32" width="10.58" height="20.83" fill="#16a34a" opacity="0.82"/>
+<line x1="438.33" y1="186.86" x2="438.33" y2="210.53" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="433.04" y="195.32" width="10.58" height="10.61" fill="#dc2626" opacity="0.82"/>
+<line x1="457.22" y1="205.62" x2="457.22" y2="337.52" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="451.93" y="205.90" width="10.58" height="94.18" fill="#dc2626" opacity="0.82"/>
+<line x1="476.11" y1="256.40" x2="476.11" y2="333.14" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="470.82" y="256.60" width="10.58" height="43.46" fill="#16a34a" opacity="0.82"/>
+<line x1="495.00" y1="252.18" x2="495.00" y2="284.79" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="489.71" y="256.60" width="10.58" height="23.95" fill="#dc2626" opacity="0.82"/>
+<line x1="513.89" y1="279.14" x2="513.89" y2="298.36" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="508.60" y="280.62" width="10.58" height="16.12" fill="#dc2626" opacity="0.82"/>
+<line x1="532.78" y1="284.83" x2="532.78" y2="309.13" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="527.49" y="296.50" width="10.58" height="1.50" fill="#16a34a" opacity="0.82"/>
+<line x1="551.67" y1="290.23" x2="551.67" y2="305.07" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="546.38" y="295.52" width="10.58" height="1.50" fill="#16a34a" opacity="0.82"/>
+<line x1="570.56" y1="286.82" x2="570.56" y2="304.40" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="565.27" y="288.00" width="10.58" height="7.52" fill="#16a34a" opacity="0.82"/>
+<line x1="589.44" y1="275.00" x2="589.44" y2="290.03" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="584.16" y="287.94" width="10.58" height="1.50" fill="#16a34a" opacity="0.82"/>
+<line x1="608.33" y1="286.19" x2="608.33" y2="297.19" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="603.04" y="287.92" width="10.58" height="8.72" fill="#dc2626" opacity="0.82"/>
+<line x1="627.22" y1="284.15" x2="627.22" y2="299.42" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="621.93" y="286.13" width="10.58" height="10.48" fill="#16a34a" opacity="0.82"/>
+<line x1="646.11" y1="278.61" x2="646.11" y2="290.57" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="640.82" y="285.97" width="10.58" height="1.50" fill="#16a34a" opacity="0.82"/>
+<line x1="665.00" y1="279.70" x2="665.00" y2="287.25" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="659.71" y="284.55" width="10.58" height="1.50" fill="#16a34a" opacity="0.82"/>
+<line x1="683.89" y1="282.91" x2="683.89" y2="292.85" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="678.60" y="284.55" width="10.58" height="4.40" fill="#dc2626" opacity="0.82"/>
+<line x1="702.78" y1="285.06" x2="702.78" y2="292.34" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="697.49" y="288.95" width="10.58" height="1.50" fill="#dc2626" opacity="0.82"/>
+<line x1="721.67" y1="280.60" x2="721.67" y2="290.59" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="716.38" y="283.21" width="10.58" height="6.69" fill="#16a34a" opacity="0.82"/>
+<line x1="740.56" y1="264.51" x2="740.56" y2="284.08" stroke="#16a34a" stroke-width="1.4"/>
+<rect x="735.27" y="269.46" width="10.58" height="13.75" fill="#16a34a" opacity="0.82"/>
+<line x1="70" y1="285.67" x2="750" y2="285.67" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="760" y="289.67" font-family="Arial" font-size="12" fill="#2563eb">Entry low 705.57</text>
+<line x1="70" y1="273.32" x2="750" y2="273.32" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="760" y="277.32" font-family="Arial" font-size="12" fill="#2563eb">Entry high 711.66</text>
+<line x1="70" y1="358.21" x2="750" y2="358.21" stroke="#dc2626" stroke-width="1.5"/>
+<text x="760" y="362.21" font-family="Arial" font-size="12" fill="#dc2626">Stop 669.80</text>
+<line x1="70" y1="122.08" x2="750" y2="122.08" stroke="#16a34a" stroke-width="1.5"/>
+<text x="760" y="126.08" font-family="Arial" font-size="12" fill="#16a34a">TP1 786.23</text>
+<line x1="70" y1="43.37" x2="750" y2="43.37" stroke="#15803d" stroke-width="1.5"/>
+<text x="760" y="47.37" font-family="Arial" font-size="12" fill="#15803d">TP2 825.05</text>
+<line x1="70" y1="269.46" x2="750" y2="269.46" stroke="#111827" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="760" y="273.46" font-family="Arial" font-size="12" fill="#111827">Last 713.56</text>
+<text x="70" y="393" font-family="Arial" font-size="12" fill="#555">Candles: latest 36 x 4h Binance klines. Lines show entry zone, stop, TP1, TP2, and latest close.</text>
+<text x="70" y="415" font-family="Arial" font-size="12" fill="#555">This chart is generated from locally fetched OHLCV, so you can compare it with Binance or TradingView manually.</text>
+</svg>

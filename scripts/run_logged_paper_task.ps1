@@ -17,12 +17,12 @@ New-Item -ItemType Directory -Force -Path $logDir | Out-Null
 if ($Mode -eq "daily") {
     $logPath = Join-Path $logDir "daily_paper_update.log"
     $label = "daily paper update"
-    $commandArgs = @("main.py", "daily", "--account", "demo")
+    $commandArgs = @("main.py", "daily", "--account", "demo", "--no-obsidian")
     $successSteps = @("scan done", "add-from-scan done", "paper update done", "paper report done", "observation-dashboard done")
 } else {
     $logPath = Join-Path $logDir "paper_4h_update.log"
     $label = "paper 4h update"
-    $commandArgs = @("main.py", "paper", "cycle", "--run-type", "paper_4h_update", "--account", "demo")
+    $commandArgs = @("main.py", "paper", "cycle", "--run-type", "paper_4h_update", "--account", "demo", "--no-obsidian")
     $successSteps = @("paper update done", "paper report done", "observation-dashboard done")
 }
 
