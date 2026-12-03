@@ -1,0 +1,21 @@
+﻿symbol,event_id,start,end,confirm,direction,start_price,end_price,confirm_price,reversal_boundary,selection,human_visual_review,codex_visual_review
+BTCUSDT,BTCUSDT_q0.005_00001,497,811,855,1,119256.3,120612.7,119983.1,120009.6365,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+BTCUSDT,BTCUSDT_q0.005_00080,11344,11357,11358,-1,115006.9,107676.7,108889.6,108215.08349999998,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+BTCUSDT,BTCUSDT_q0.005_00694,62773,62911,62963,-1,96439.5,95690.0,96184.0,96168.44999999998,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+BTCUSDT,BTCUSDT_q0.005_01365,122422,124721,124923,1,87236.2,88060.7,87614.1,87620.3965,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+BTCUSDT,BTCUSDT_q0.005_01386,129268,129400,129422,-1,87950.9,87255.7,87709.3,87691.97849999998,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ETHUSDT,ETHUSDT_q0.005_00001,187,497,506,-1,4549.27,4427.04,4449.43,4449.1752,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ETHUSDT,ETHUSDT_q0.005_00143,11344,11356,11357,-1,3908.32,3553.67,3613.14,3571.43835,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ETHUSDT,ETHUSDT_q0.005_01260,60937,60950,60954,1,3197.97,3236.0,3219.42,3219.82,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ETHUSDT,ETHUSDT_q0.005_02468,122304,122958,123039,1,2920.58,2937.32,2921.79,2922.6334,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ETHUSDT,ETHUSDT_q0.005_02519,129251,129408,129425,-1,2984.3,2963.39,2978.59,2978.20695,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ZECUSDT,ZECUSDT_q0.005_00001,1,2,3,-1,132.75,131.51,132.97,132.16754999999998,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ZECUSDT,ZECUSDT_q0.005_01615,11356,11364,11365,-1,211.93,150.29,167.51,151.04144999999997,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ZECUSDT,ZECUSDT_q0.005_06309,51044,51052,51053,-1,622.26,608.5,615.17,611.5424999999999,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ZECUSDT,ZECUSDT_q0.005_12456,123949,124181,124188,1,512.61,519.06,516.25,516.4647,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+ZECUSDT,ZECUSDT_q0.005_12616,129429,129556,129590,1,508.53,514.88,512.2,512.3056,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+SOLUSDT,SOLUSDT_q0.005_00001,117,190,207,1,230.76,234.34,232.99,233.16830000000002,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+SOLUSDT,SOLUSDT_q0.005_00242,11357,11359,11361,-1,175.95,148.52,154.97,149.2626,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+SOLUSDT,SOLUSDT_q0.005_01631,56329,56362,56369,1,169.75,171.81,170.76,170.95095,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+SOLUSDT,SOLUSDT_q0.005_03203,124196,124760,124824,1,123.64,124.93,124.28,124.30535,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass
+SOLUSDT,SOLUSDT_q0.005_03260,129264,129408,129416,-1,125.43,123.58,124.22,124.19789999999999,"first/middle/last/longest/largest, deduplicated",pending_user_M4_review,pass

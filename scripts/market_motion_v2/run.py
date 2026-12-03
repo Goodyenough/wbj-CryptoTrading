@@ -221,10 +221,14 @@ def plot_coin(symbol, a, groups, output):
     fig, axes = plt.subplots(3, 2, figsize=(12, 12), constrained_layout=True)
     for d, label, color in [(1, "up", "#2463a6"), (-1, "down", "#b54b38")]:
         es = [e for e in main if e["direction"] == d]
-        axes[0, 0].hist([e["amplitude_pct"] for e in es], bins=[0, .5, 1, 2, 3, 5, 10, 20, 50, 100],
-                        histtype="step", label=label, color=color)
-        axes[0, 1].hist([e["duration_minutes"] / 60 for e in es], bins=[0, .25, .5, 1, 2, 4, 8, 12, 24, 48, 96],
-                        histtype="step", label=label, color=color)
+        offset = -.18 if d == 1 else .18
+        # Category bins retain the full tail without squeezing all typical
+        # observations into the leftmost pixels of a 0..100% / 0..96h axis.
+        amp_bins = np.histogram([e["amplitude_pct"] for e in es], bins=[0, .5, 1, 2, 3, 5, np.inf])[0]
+        time_bins = np.bincount(np.searchsorted(P["duration_boundaries_minutes"],
+            [e["duration_minutes"] for e in es], side="left"), minlength=9)
+        axes[0, 0].bar(np.arange(6) + offset, amp_bins, .36, label=label, color=color)
+        axes[0, 1].bar(np.arange(9) + offset, time_bins, .36, label=label, color=color)
         axes[1, 0].scatter([e["duration_minutes"] / 60 for e in es], [e["amplitude_pct"] for e in es],
                            s=6, alpha=.35, label=label, color=color)
         axes[1, 1].hist([e["max_adverse_pct"] for e in es], bins=np.linspace(0, .5, 31),
@@ -235,8 +239,10 @@ def plot_coin(symbol, a, groups, output):
             axes[2, 1].plot(P["release_horizons_minutes"],
                 [np.median([e[f"release_{h}m"] for e in selected]) * 100 for h in P["release_horizons_minutes"]],
                 marker="o", label=label + " >=1%", color=color)
-    labels = [("Amplitude distribution", "Wave amplitude (%)", "Waves"),
-              ("Duration distribution", "Hours (irregular bins)", "Waves"),
+    axes[0, 0].set_xticks(range(6), ["<0.5", "0.5-1", "1-2", "2-3", "3-5", ">=5"])
+    axes[0, 1].set_xticks(range(9), ["<=15m", "15-30m", "30-60m", "1-2h", "2-4h", "4-8h", "8-12h", "12-24h", ">24h"], rotation=30)
+    labels = [("Amplitude distribution (exclusive groups)", "Wave amplitude (%)", "Waves"),
+              ("Duration distribution (exclusive groups)", "Duration", "Waves"),
               ("Amplitude vs duration", "Hours", "Amplitude (%)"),
               ("Internal adverse move (threshold constrained)", "Maximum adverse (%)", "Waves"),
               ("Daily >=1% waves; zeros retained", "UTC day index", "Waves"),

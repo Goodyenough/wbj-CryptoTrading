@@ -1,0 +1,8 @@
+{
+  "H1": "sample_conditional_support",
+  "H2": "trading_causality_not_tested_insufficient",
+  "H3": "specific_feature_differences_not_trading_superiority",
+  "scope": "M1-M4 only",
+  "next_action": "STOP_WAIT_USER_REVIEW",
+  "production_changed": false
+}

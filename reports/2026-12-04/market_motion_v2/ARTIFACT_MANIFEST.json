@@ -1,0 +1,227 @@
+[
+  {
+    "path": "audit.csv",
+    "bytes": 403,
+    "sha256": "add0bbfcd098783e6ab0a7c46a94120ea46be30c6c019aedf54ed7dce82c7b74"
+  },
+  {
+    "path": "blocks.csv",
+    "bytes": 69699,
+    "sha256": "3d69bc6aefa1a630217c78316e250d237b770293752df5b214d5de4fd5ce8089"
+  },
+  {
+    "path": "BTCUSDT_extreme_days.json",
+    "bytes": 128,
+    "sha256": "88bcb4dd69b612f05a762182752d557d84f2cfd1c9a292958946cc7440854015"
+  },
+  {
+    "path": "BTCUSDT_report.md",
+    "bytes": 1599,
+    "sha256": "f871513701dd490a583141fdc603ccbf8cf282a3ffb12541a359d4f6eac1d80c"
+  },
+  {
+    "path": "charts/BTCUSDT_overview.png",
+    "bytes": 288701,
+    "sha256": "c320377e2220951be0914241f7330f95b430241e1ae9940f5c84996f35eb06f2"
+  },
+  {
+    "path": "charts/BTCUSDT_samples.png",
+    "bytes": 425337,
+    "sha256": "e119cb8c265be1b002ec5608b60e67e727ee8bec710daa3008c284df96c27a5e"
+  },
+  {
+    "path": "charts/ETHUSDT_overview.png",
+    "bytes": 290775,
+    "sha256": "ca44833984c673f5bd6b54e2159bf17493a54a82ea66877f3936a6e454e19c97"
+  },
+  {
+    "path": "charts/ETHUSDT_samples.png",
+    "bytes": 407730,
+    "sha256": "5149a961617aa329785be7b7c6e85c75e5a03ad9b4707e4ee885ba0fc09c1c82"
+  },
+  {
+    "path": "charts/SOLUSDT_overview.png",
+    "bytes": 287439,
+    "sha256": "c99939068168c9907b5945f667032abc6f2f57b674191296901b3fe4081f3bf8"
+  },
+  {
+    "path": "charts/SOLUSDT_samples.png",
+    "bytes": 393642,
+    "sha256": "83ff7ec56c7f473633b7a9654eec389947ed265716b55aa397288c6fc881b8d1"
+  },
+  {
+    "path": "charts/ZECUSDT_overview.png",
+    "bytes": 252620,
+    "sha256": "b61632474cedff4206d0278bbc49d7469cbdfda43ac0f35fb190c668b1ee94aa"
+  },
+  {
+    "path": "charts/ZECUSDT_samples.png",
+    "bytes": 362188,
+    "sha256": "953578f4c25780ac995cc8282f224b939d4bb3c993e6954c041188ec0e247759"
+  },
+  {
+    "path": "charts_initial/BTCUSDT_overview.png",
+    "bytes": 278360,
+    "sha256": "eb3da5bc30bce56524bdae59a30ebc17169e3906fae216099b038a89c21ed2cd"
+  },
+  {
+    "path": "charts_initial/ETHUSDT_overview.png",
+    "bytes": 280120,
+    "sha256": "14960813c20da5021d1e61c9425b70ac425cadbbd8f087254755e7b39ffee647"
+  },
+  {
+    "path": "charts_initial/SOLUSDT_overview.png",
+    "bytes": 276921,
+    "sha256": "19eea8225059a486e9434a8e5bf69618391af4e0a1c4e67a17580215c8d2de06"
+  },
+  {
+    "path": "charts_initial/ZECUSDT_overview.png",
+    "bytes": 241680,
+    "sha256": "4e70fbc34f192a782fc38e7ce39f8ae45fc3c7f16cb0e2c36f208d767ed037f9"
+  },
+  {
+    "path": "comparison_primary.csv",
+    "bytes": 26260,
+    "sha256": "21ade601fe1ec2c2af9ed22f1c392c26a34020c63b8f564cc8a816e6901b6ac9"
+  },
+  {
+    "path": "completed_manifest.json",
+    "bytes": 1797,
+    "sha256": "1756ecdded2a1623b1e9260b3a1549f0105aa4ec0a72ad58c909d9051c6b9412"
+  },
+  {
+    "path": "daily.csv",
+    "bytes": 1532605,
+    "sha256": "b19b541fe1e9a331f1c072fa8dcacb2f4655d432ba58379d21c5592a82060a80"
+  },
+  {
+    "path": "data_quality.json",
+    "bytes": 3513,
+    "sha256": "c0d23f2fff0f92014d26fb25ecc6560a24460b96d9ddeb5e8f33b242a5886846"
+  },
+  {
+    "path": "DECISION.json",
+    "bytes": 264,
+    "sha256": "b5965f5c8da12a9f082eb1148ce16d65f00853eac22c8b06dbb0b999384cbfda"
+  },
+  {
+    "path": "duration.csv",
+    "bytes": 150334,
+    "sha256": "acaa905eef0763bb091711615b4bd0aec6f3003107de58f64a9a01ba7dd87d23"
+  },
+  {
+    "path": "ETHUSDT_extreme_days.json",
+    "bytes": 127,
+    "sha256": "423db861e8b3c410062e93b9863b3e55f43b46dd3019d3a8223700573f89169e"
+  },
+  {
+    "path": "ETHUSDT_report.md",
+    "bytes": 1618,
+    "sha256": "3ecb6fe245dfeae57f768db7df4824cd365b37a3f6041696e491264df1d880bf"
+  },
+  {
+    "path": "events.csv",
+    "bytes": 25911289,
+    "sha256": "d9d62880483280673cc205af6c957c79b1932821d98f4bccd9823fdb59900bce"
+  },
+  {
+    "path": "fixed_efficiency.csv",
+    "bytes": 1464,
+    "sha256": "67cb746693fbd3e5c67bca57a04ef60bc82d7216728ba6d48e95f35c9a38dbbf"
+  },
+  {
+    "path": "input_manifest.json",
+    "bytes": 5045,
+    "sha256": "af7dca352e39e4ee8aba4dbe2b8c88c02646da4ece05fa122537e2f429a0be4e"
+  },
+  {
+    "path": "MEASUREMENT.md",
+    "bytes": 4224,
+    "sha256": "a3d77a57f17ca6f4e8b7eb691fcb76ad1656d67615c505901717c98687e6276b"
+  },
+  {
+    "path": "parameters.json",
+    "bytes": 849,
+    "sha256": "aa69a4194aeeaeca47da0286fd3444b036cf30f3a8e70b30507e6d967c3b1e3c"
+  },
+  {
+    "path": "pre_analysis_manifest.json",
+    "bytes": 1797,
+    "sha256": "445212f13abe51c62ec1bdf9b1ed270685ac193a85c6cb14aef7a8cf436c0d84"
+  },
+  {
+    "path": "pre_data_manifest.json",
+    "bytes": 1797,
+    "sha256": "077a7e86470451fbbe9219679909ffefe9f9f6ea2ef20e43a3ca8a8f80a68b75"
+  },
+  {
+    "path": "release.csv",
+    "bytes": 714529,
+    "sha256": "ed6b5d04a4c8601baa4f2560bd46b25c3e30b7da9d7ee80d7d48b4b740c819e5"
+  },
+  {
+    "path": "REPORT.md",
+    "bytes": 11197,
+    "sha256": "eda872f18058e6708153ef4d0cca6dfb885d25d60856a54bfd1bc5d92c44e014"
+  },
+  {
+    "path": "SOLUSDT_extreme_days.json",
+    "bytes": 128,
+    "sha256": "28328a567eed4074b5507a552817cd5b6d9b61fa88981a6d91d34c37d0e5e276"
+  },
+  {
+    "path": "SOLUSDT_report.md",
+    "bytes": 1625,
+    "sha256": "264d2dec60030b9f0a4223914605e272470c4af9ffada12b0e4c5ca6febc080e"
+  },
+  {
+    "path": "summary.csv",
+    "bytes": 171932,
+    "sha256": "d2eab784bd568c30fee896996beaf4fe0a271ea76fb53503b0a2330498231787"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 644873,
+    "sha256": "f42fe79264445831ec682f98c43652cbb6188e1e71cd947398f153e6101e9343"
+  },
+  {
+    "path": "trimmed.csv",
+    "bytes": 33016,
+    "sha256": "12870617a67c5a816e7661602cc75d1e472e1df7b75916bcea628ee46cb4f9fc"
+  },
+  {
+    "path": "VALIDATION.json",
+    "bytes": 398,
+    "sha256": "9e0650ec74cbdc1a219ac9f965bd5949bc2662d20106ede58100985a571fef88"
+  },
+  {
+    "path": "VISUAL_REVIEW.md",
+    "bytes": 2881,
+    "sha256": "f6dcec12d5326aa1ce06e1638c6db6db23031e8cac05571b7e409cb3e5b5b904"
+  },
+  {
+    "path": "visual_samples.csv",
+    "bytes": 3438,
+    "sha256": "426408e1ad6de035833785659f40b6a8ae1ac2ea7bea19ed92b7a5f5ae50ad8e"
+  },
+  {
+    "path": "visualization_manifest.json",
+    "bytes": 2540,
+    "sha256": "cff596593452bd441cf7bcc6f09b27b2b5dd1c37770e230b166a4e959535459f"
+  },
+  {
+    "path": "weekly.csv",
+    "bytes": 272372,
+    "sha256": "f3b955875b3a6728f269c3b7cfd504b23db86e623f15deaace6e83d6cba0b34e"
+  },
+  {
+    "path": "ZECUSDT_extreme_days.json",
+    "bytes": 126,
+    "sha256": "ce8a307d98f423743b2b9dd9744be993cc64c4b6e8b9d13081d9a184efbf4254"
+  },
+  {
+    "path": "ZECUSDT_report.md",
+    "bytes": 1630,
+    "sha256": "e8ad57272abf4dfb49be9dc5941c1da6f0ac798067a0cb8f09b3727602479da5"
+  }
+]

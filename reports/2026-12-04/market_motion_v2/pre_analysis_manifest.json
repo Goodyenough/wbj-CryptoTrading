@@ -1,0 +1,77 @@
+{
+  "git_commit": "fcc33211cea02cec810aadcece0346b2b4519471",
+  "utc": "2026-12-03T16:07:30.686271+00:00",
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "parameters": {
+    "symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "ZECUSDT",
+      "SOLUSDT"
+    ],
+    "start": "2025-10-03",
+    "end": "2026-01-01",
+    "reversal_thresholds": [
+      0.003,
+      0.005,
+      0.01
+    ],
+    "primary_threshold": 0.005,
+    "amplitude_thresholds_pct": [
+      0.5,
+      1,
+      2,
+      3,
+      5
+    ],
+    "duration_boundaries_minutes": [
+      15,
+      30,
+      60,
+      120,
+      240,
+      480,
+      720,
+      1440
+    ],
+    "release_horizons_minutes": [
+      5,
+      15,
+      30,
+      60,
+      120,
+      240
+    ],
+    "release_fractions": [
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "efficiency_horizons_minutes": [
+      15,
+      60,
+      240
+    ],
+    "aggregate_minutes": [
+      3,
+      5,
+      15,
+      30,
+      60,
+      240
+    ],
+    "extreme_days_removed": 3,
+    "scope": "M1-M4; R01 R02 R03 R05 R06 only; stop after M4"
+  },
+  "source_sha256": {
+    "__init__.py": "6ff8aaa551d8a1c825c22b2419914cf2d1b6b6caefdd1e7500c42937761fb0a0",
+    "core.py": "04fe9007c94a9deeb454ef2c8c031f627c9a459e318eec9548222605ce83071d",
+    "MEASUREMENT.md": "a3d77a57f17ca6f4e8b7eb691fcb76ad1656d67615c505901717c98687e6276b",
+    "parameters.json": "aa69a4194aeeaeca47da0286fd3444b036cf30f3a8e70b30507e6d967c3b1e3c",
+    "run.py": "369f5a62e3f47c401342c62e2ae7d6e63ec2c507bddec0c3a9db7efcf767043f",
+    "USER_PLAN_V2.md": "a44d74e27168b6c617f912c2bb41dff0e5c9b018a831e8b598f6eab1f75e8a0c"
+  },
+  "shared_reader_sha256": "23d3049d3fad35dfc67afefaceeb808c83e7f450e50dce475d8eb9361e5a3a23"
+}

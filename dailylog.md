@@ -2726,3 +2726,11 @@ dynamic universe 回测（1 年窗口，418 symbols，全缓存）约 644 秒。
 - 验证：30 passed；手算、前缀不变、结束后不读下一波段、边界归组、四币限制与聚合缺柱检查通过；compileall通过。首次统计前冻结实现。
 - 环境：numpy2.5.4保持；新增matplotlib3.11.2用于标准研究图，requirements.txt记录版本；原生产配置不改。
 - Git：随 `research: implement V2 descriptive market motion analysis` 提交推送；下一步M1数据检查后离线统计，无策略回测。
+
+
+## 2026-12-04 00:14 +08:00 - 完成V2 M1–M4并停止开发
+
+- 变更：运行四币旧年份数据检查与描述统计，交付单币/综合报告、CSV、图表与抽样记录；更新TODO、路线、系统概览、实验账本及Obsidian记录。仅图表分组展示修正，原图保留且统计SHA不变。
+- 原因：按用户确认V2回答H1/H2/H3，不再开发旧方案的信号/止损/评分/组合。BTC/ETH/SOL复用归档，只补ZEC指定旧月1m数据。
+- 验证：30 passed；4×129600完整分钟，12份归档官方校验；64116完整波段与24删失段分列，288统计组逐日/周/时长对账及释放100%/剩余0检查通过；20段目视核对，全部事件独立审计零失败。M4后STOP_WAIT_USER_REVIEW。
+- Git：测量口径8047a55，实现fcc3321；本条及成果随 `research: deliver V2 four-coin market motion findings` 提交并推送。当前代码补充只作报告/导出核对及图表展示，无新策略计算。数据库/原生产配置及自动化不改。

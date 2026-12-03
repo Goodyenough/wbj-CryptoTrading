@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "total_events": 64140,
+  "complete_events": 64116,
+  "censored_events": 24,
+  "groups_reconciled": 288,
+  "checks": [
+    "unique_event_ids",
+    "endpoint_confirmation_order",
+    "ended_release_100_remaining_0",
+    "event_daily_weekly_duration_totals",
+    "exclusive_partition",
+    "aggregate_hashes",
+    "presentation_did_not_change_statistics"
+  ]
+}
