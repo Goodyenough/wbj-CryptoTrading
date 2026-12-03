@@ -2682,3 +2682,11 @@ dynamic universe 回测（1 年窗口，418 symbols，全缓存）约 644 秒。
 
 - Git：封存提交 `67267af1f2d768822bbaafb74dbc738daabf33b7` 已成功推送对应origin分支；本条为提交号回填，以 `docs: record research archive delivery` 提交并推送。
 - 验证：备份766个文件逐一重算SHA256全部一致；研究目录为sparse-checkout，使用git add --sparse保留原文历史后归档。主分支原讨论记录的14处历史行尾空格保留，忽略行尾空格后的diff检查通过；研究分支diff检查通过。无新回测，未改生产策略配置。
+
+
+## 2026-12-03 23:38 +08:00 - 新建日内顺势交易对象研究设计
+
+- 变更：按用户六步方案建立研究草案并更新TODO、路线图与开发计划；新分支codex/intraday-universe-research-design。
+- 原因：先确定适合交易的少量币种，避免无定义的波段计数、事后最大空间和评分调参再次扩大研究复杂度。
+- 验证：核对旧封存协议、用户明确保留数据边界；只查官方文档，未请求近期行情、未取数/回测、未改生产；草案明确事实/观察/假设/决定及支持/否定/不足标准，链接/差异检查提交前执行。
+- Git：本条随 `docs: design intraday trend trading universe research` 提交并推送；实际Git编号以该提交为准，无代码变更无需运行测试套件。
